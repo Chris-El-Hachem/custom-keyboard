@@ -5375,7 +5375,7 @@
 	)
 	(rectangle
 		(start 375.92 147.32)
-		(end 400.05 190.5)
+		(end 400.05 196.85)
 		(stroke
 			(width 0)
 			(type default)
@@ -5422,7 +5422,7 @@
 		(uuid "d132b596-cd44-4771-8a71-c59349d550d5")
 	)
 	(rectangle
-		(start 304.8 194.31)
+		(start 304.8 200.66)
 		(end 407.67 250.19)
 		(stroke
 			(width 0)
@@ -5482,7 +5482,7 @@
 	)
 	(text "MCU Caps"
 		(exclude_from_sim no)
-		(at 316.738 198.628 0)
+		(at 316.738 203.708 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -5617,7 +5617,7 @@
 		(uuid "0ced972c-208b-49eb-a055-497c5c40d473")
 	)
 	(junction
-		(at 388.62 205.74)
+		(at 388.62 210.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0ddb88e8-8126-4536-9494-47ecbf0a0134")
@@ -5677,7 +5677,7 @@
 		(uuid "1e59397b-5265-4c82-8009-2d4f4d25dfc8")
 	)
 	(junction
-		(at 337.82 210.82)
+		(at 337.82 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1eac981f-622a-427a-9b19-66129dd922f0")
@@ -5689,7 +5689,7 @@
 		(uuid "22f2d1f1-0d03-4f59-80d9-627b3aec97de")
 	)
 	(junction
-		(at 398.78 210.82)
+		(at 398.78 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2810a12b-65cb-4e7e-9db0-91a168a2310f")
@@ -5761,7 +5761,7 @@
 		(uuid "41c8bc43-1df3-49b4-8b62-cd022fa6fcb0")
 	)
 	(junction
-		(at 347.98 210.82)
+		(at 347.98 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "443d51f4-9223-45b7-ba8c-7ba7c1fe62db")
@@ -5791,7 +5791,7 @@
 		(uuid "45dff0c7-b1f1-421d-8f47-2f139829d205")
 	)
 	(junction
-		(at 378.46 205.74)
+		(at 378.46 210.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "465c1929-e8a7-47f2-adfe-a09a35d6fa82")
@@ -5971,7 +5971,7 @@
 		(uuid "7c6967fc-8539-4587-8096-4f83088a9087")
 	)
 	(junction
-		(at 378.46 210.82)
+		(at 378.46 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "82011d84-ac75-4298-9e50-11c802719c91")
@@ -6043,7 +6043,7 @@
 		(uuid "8b37ca35-81a4-4359-bbe7-b4fe8c668b06")
 	)
 	(junction
-		(at 337.82 205.74)
+		(at 337.82 210.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8d43745d-330f-42a8-8ecc-729503b33db7")
@@ -6187,7 +6187,7 @@
 		(uuid "b76d12d6-69bf-40bb-853b-c1f57dfd003d")
 	)
 	(junction
-		(at 358.14 210.82)
+		(at 358.14 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bb542f71-c83e-428a-b598-90ad53265855")
@@ -6223,7 +6223,7 @@
 		(uuid "c067a6da-45d0-4366-9194-2fa5d0399fcf")
 	)
 	(junction
-		(at 398.78 236.22)
+		(at 398.78 241.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c0d3fd0c-d7af-4ec0-8c89-d9d058815685")
@@ -6259,7 +6259,7 @@
 		(uuid "c9657095-70c0-4480-a1d7-0637aa60e1d2")
 	)
 	(junction
-		(at 347.98 205.74)
+		(at 347.98 210.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ccf5ba16-0abd-4ef7-931f-364927db2b8c")
@@ -6295,7 +6295,7 @@
 		(uuid "d2f0cc14-9812-476c-82df-588ce9a6417f")
 	)
 	(junction
-		(at 388.62 231.14)
+		(at 388.62 236.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d37835b9-c518-4577-93d7-b062018cc273")
@@ -6361,7 +6361,7 @@
 		(uuid "de94f358-0cde-44f4-88cd-0f61747e2ff2")
 	)
 	(junction
-		(at 398.78 205.74)
+		(at 398.78 210.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "df054abb-47b3-4ec0-b719-160a860ded11")
@@ -6373,13 +6373,13 @@
 		(uuid "df3fc9f2-3a91-479b-89b8-0eed0739f829")
 	)
 	(junction
-		(at 358.14 205.74)
+		(at 358.14 210.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e0c1110f-06dd-45fc-adb0-51d506f17346")
 	)
 	(junction
-		(at 388.62 210.82)
+		(at 388.62 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e18cee30-c6d6-4619-a103-6e6ca0b2153f")
@@ -6427,19 +6427,19 @@
 		(uuid "ed2bca5b-23e8-4f06-9b80-83ebdb1395d5")
 	)
 	(junction
-		(at 368.3 205.74)
+		(at 368.3 210.82)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ef30a090-b45d-4ade-8e29-4ea4f5e00e38")
 	)
 	(junction
-		(at 368.3 210.82)
+		(at 368.3 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f02761cb-fbe8-4925-a733-7bc9235cf85b")
 	)
 	(junction
-		(at 398.78 231.14)
+		(at 398.78 236.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f0b7d6fb-624b-47dc-84f6-19031b0f66b3")
@@ -6487,7 +6487,7 @@
 		(uuid "f851189b-2787-4dd8-81da-223e84c8fb0f")
 	)
 	(junction
-		(at 388.62 236.22)
+		(at 388.62 241.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fb109c0f-0865-43dc-8cd0-bf6372cba29c")
@@ -6560,7 +6560,7 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 205.74) (xy 378.46 205.74)
+			(xy 368.3 210.82) (xy 378.46 210.82)
 		)
 		(stroke
 			(width 0)
@@ -6750,7 +6750,7 @@
 	)
 	(wire
 		(pts
-			(xy 388.62 210.82) (xy 398.78 210.82)
+			(xy 388.62 215.9) (xy 398.78 215.9)
 		)
 		(stroke
 			(width 0)
@@ -6760,7 +6760,7 @@
 	)
 	(wire
 		(pts
-			(xy 368.3 210.82) (xy 378.46 210.82)
+			(xy 368.3 215.9) (xy 378.46 215.9)
 		)
 		(stroke
 			(width 0)
@@ -6960,7 +6960,7 @@
 	)
 	(wire
 		(pts
-			(xy 398.78 228.6) (xy 398.78 231.14)
+			(xy 398.78 233.68) (xy 398.78 236.22)
 		)
 		(stroke
 			(width 0)
@@ -7140,7 +7140,7 @@
 	)
 	(wire
 		(pts
-			(xy 398.78 236.22) (xy 398.78 238.76)
+			(xy 398.78 241.3) (xy 398.78 243.84)
 		)
 		(stroke
 			(width 0)
@@ -7200,7 +7200,7 @@
 	)
 	(wire
 		(pts
-			(xy 388.62 205.74) (xy 398.78 205.74)
+			(xy 388.62 210.82) (xy 398.78 210.82)
 		)
 		(stroke
 			(width 0)
@@ -7290,7 +7290,7 @@
 	)
 	(wire
 		(pts
-			(xy 388.62 236.22) (xy 398.78 236.22)
+			(xy 388.62 241.3) (xy 398.78 241.3)
 		)
 		(stroke
 			(width 0)
@@ -7320,7 +7320,7 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 231.14) (xy 388.62 231.14)
+			(xy 378.46 236.22) (xy 388.62 236.22)
 		)
 		(stroke
 			(width 0)
@@ -7500,7 +7500,7 @@
 	)
 	(wire
 		(pts
-			(xy 398.78 203.2) (xy 398.78 205.74)
+			(xy 398.78 208.28) (xy 398.78 210.82)
 		)
 		(stroke
 			(width 0)
@@ -7620,7 +7620,7 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 205.74) (xy 388.62 205.74)
+			(xy 378.46 210.82) (xy 388.62 210.82)
 		)
 		(stroke
 			(width 0)
@@ -7630,7 +7630,7 @@
 	)
 	(wire
 		(pts
-			(xy 347.98 205.74) (xy 358.14 205.74)
+			(xy 347.98 210.82) (xy 358.14 210.82)
 		)
 		(stroke
 			(width 0)
@@ -7720,7 +7720,7 @@
 	)
 	(wire
 		(pts
-			(xy 347.98 210.82) (xy 358.14 210.82)
+			(xy 347.98 215.9) (xy 358.14 215.9)
 		)
 		(stroke
 			(width 0)
@@ -8210,7 +8210,7 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 210.82) (xy 388.62 210.82)
+			(xy 378.46 215.9) (xy 388.62 215.9)
 		)
 		(stroke
 			(width 0)
@@ -8290,7 +8290,7 @@
 	)
 	(wire
 		(pts
-			(xy 327.66 210.82) (xy 337.82 210.82)
+			(xy 327.66 215.9) (xy 337.82 215.9)
 		)
 		(stroke
 			(width 0)
@@ -8610,7 +8610,7 @@
 	)
 	(wire
 		(pts
-			(xy 388.62 231.14) (xy 398.78 231.14)
+			(xy 388.62 236.22) (xy 398.78 236.22)
 		)
 		(stroke
 			(width 0)
@@ -8820,7 +8820,7 @@
 	)
 	(wire
 		(pts
-			(xy 358.14 210.82) (xy 368.3 210.82)
+			(xy 358.14 215.9) (xy 368.3 215.9)
 		)
 		(stroke
 			(width 0)
@@ -9050,7 +9050,7 @@
 	)
 	(wire
 		(pts
-			(xy 337.82 210.82) (xy 347.98 210.82)
+			(xy 337.82 215.9) (xy 347.98 215.9)
 		)
 		(stroke
 			(width 0)
@@ -9280,7 +9280,7 @@
 	)
 	(wire
 		(pts
-			(xy 398.78 210.82) (xy 398.78 213.36)
+			(xy 398.78 215.9) (xy 398.78 218.44)
 		)
 		(stroke
 			(width 0)
@@ -9310,7 +9310,7 @@
 	)
 	(wire
 		(pts
-			(xy 327.66 205.74) (xy 337.82 205.74)
+			(xy 327.66 210.82) (xy 337.82 210.82)
 		)
 		(stroke
 			(width 0)
@@ -9540,7 +9540,7 @@
 	)
 	(wire
 		(pts
-			(xy 358.14 205.74) (xy 368.3 205.74)
+			(xy 358.14 210.82) (xy 368.3 210.82)
 		)
 		(stroke
 			(width 0)
@@ -9570,7 +9570,7 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 236.22) (xy 388.62 236.22)
+			(xy 378.46 241.3) (xy 388.62 241.3)
 		)
 		(stroke
 			(width 0)
@@ -9630,7 +9630,7 @@
 	)
 	(wire
 		(pts
-			(xy 337.82 205.74) (xy 347.98 205.74)
+			(xy 337.82 210.82) (xy 347.98 210.82)
 		)
 		(stroke
 			(width 0)
@@ -11705,7 +11705,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 378.46 233.68 0)
+		(at 378.46 238.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11716,7 +11716,7 @@
 		(fields_autoplaced yes)
 		(uuid "0533b2d2-8a3b-4a97-9970-3589c221ad19")
 		(property "Reference" "C7"
-			(at 381 232.4099 0)
+			(at 381 237.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11727,7 +11727,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 381 234.9499 0)
+			(at 381 240.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11738,7 +11738,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 378.46 233.68 0)
+			(at 378.46 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11749,7 +11749,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 378.46 233.68 0)
+			(at 378.46 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11760,7 +11760,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 378.46 243.84 0)
+			(at 378.46 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11771,7 +11771,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung Electro-Mechanics"
-			(at 378.46 233.68 0)
+			(at 378.46 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11782,7 +11782,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 378.46 233.68 0)
+			(at 378.46 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11793,7 +11793,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 378.46 233.68 0)
+			(at 378.46 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11804,7 +11804,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_VOUT" ""
-			(at 378.46 233.68 0)
+			(at 378.46 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11815,7 +11815,7 @@
 			)
 		)
 		(property "LCSC" "C1711"
-			(at 378.46 233.68 0)
+			(at 378.46 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11955,7 +11955,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 398.78 233.68 0)
+		(at 398.78 238.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11966,7 +11966,7 @@
 		(fields_autoplaced yes)
 		(uuid "064922a8-67ef-459c-99d1-b8ea4a896854")
 		(property "Reference" "C8"
-			(at 401.32 232.4099 0)
+			(at 401.32 237.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11977,7 +11977,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 401.32 234.9499 0)
+			(at 401.32 240.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11988,7 +11988,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 398.78 233.68 0)
+			(at 398.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11999,7 +11999,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 398.78 233.68 0)
+			(at 398.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12010,7 +12010,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 398.78 243.84 0)
+			(at 398.78 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12021,7 +12021,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung Electro-Mechanics"
-			(at 398.78 233.68 0)
+			(at 398.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12032,7 +12032,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KBFNFNE/3888586"
-			(at 398.78 233.68 0)
+			(at 398.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12043,7 +12043,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 398.78 233.68 0)
+			(at 398.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12054,7 +12054,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_VOUT" ""
-			(at 398.78 233.68 0)
+			(at 398.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12065,7 +12065,7 @@
 			)
 		)
 		(property "LCSC" "C318709"
-			(at 398.78 233.68 0)
+			(at 398.78 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15059,7 +15059,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 358.14 208.28 0)
+		(at 358.14 213.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15070,7 +15070,7 @@
 		(fields_autoplaced yes)
 		(uuid "1f1baeca-7364-4c41-af19-fe87dc65d277")
 		(property "Reference" "C12"
-			(at 360.68 207.0099 0)
+			(at 360.68 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15081,7 +15081,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 360.68 209.5499 0)
+			(at 360.68 214.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15092,7 +15092,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 358.14 208.28 0)
+			(at 358.14 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15103,7 +15103,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 358.14 208.28 0)
+			(at 358.14 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15114,7 +15114,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 358.14 218.44 0)
+			(at 358.14 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15125,7 +15125,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung Electro-Mechanics"
-			(at 358.14 208.28 0)
+			(at 358.14 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15136,7 +15136,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 358.14 208.28 0)
+			(at 358.14 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15147,7 +15147,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 358.14 208.28 0)
+			(at 358.14 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15158,7 +15158,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_VOUT" ""
-			(at 358.14 208.28 0)
+			(at 358.14 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15169,7 +15169,7 @@
 			)
 		)
 		(property "LCSC" "C1711"
-			(at 358.14 208.28 0)
+			(at 358.14 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15380,6 +15380,115 @@
 			(project "custom-keyboard"
 				(path "/fbba6d86-129d-4260-a304-e796ae0a8e81"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 381 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "20e25e6a-4e13-48c4-829d-5fa56d4d85b6")
+		(property "Reference" "H8"
+			(at 383.54 191.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 383.54 194.3099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 381 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 381 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 381 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_DVDD" ""
+			(at 381 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VREG_VOUT" ""
+			(at 381 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 381 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "custom-keyboard"
+				(path "/fbba6d86-129d-4260-a304-e796ae0a8e81"
+					(reference "H8")
 					(unit 1)
 				)
 			)
@@ -16264,7 +16373,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 388.62 233.68 0)
+		(at 388.62 238.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16275,7 +16384,7 @@
 		(fields_autoplaced yes)
 		(uuid "2f0389c5-4e69-4327-8d71-15e3272ec02a")
 		(property "Reference" "C6"
-			(at 391.16 232.4099 0)
+			(at 391.16 237.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16286,7 +16395,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 391.16 234.9499 0)
+			(at 391.16 240.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16297,7 +16406,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 388.62 233.68 0)
+			(at 388.62 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16308,7 +16417,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 388.62 233.68 0)
+			(at 388.62 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16319,7 +16428,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 388.62 243.84 0)
+			(at 388.62 248.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16330,7 +16439,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung Electro-Mechanics"
-			(at 388.62 233.68 0)
+			(at 388.62 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16341,7 +16450,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 388.62 233.68 0)
+			(at 388.62 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16352,7 +16461,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 388.62 233.68 0)
+			(at 388.62 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16363,7 +16472,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_VOUT" ""
-			(at 388.62 233.68 0)
+			(at 388.62 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16374,7 +16483,7 @@
 			)
 		)
 		(property "LCSC" "C1711"
-			(at 388.62 233.68 0)
+			(at 388.62 238.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20473,7 +20582,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 398.78 238.76 0)
+		(at 398.78 243.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20484,7 +20593,7 @@
 		(fields_autoplaced yes)
 		(uuid "4d9409f4-77ea-4222-aadc-df7eac87b557")
 		(property "Reference" "#PWR022"
-			(at 398.78 245.11 0)
+			(at 398.78 250.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20495,7 +20604,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 398.78 243.84 0)
+			(at 398.78 248.92 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20505,7 +20614,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 398.78 238.76 0)
+			(at 398.78 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20516,7 +20625,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 398.78 238.76 0)
+			(at 398.78 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20527,7 +20636,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 398.78 238.76 0)
+			(at 398.78 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20551,7 +20660,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 388.62 208.28 0)
+		(at 388.62 213.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20562,7 +20671,7 @@
 		(fields_autoplaced yes)
 		(uuid "4d9b36fe-9c9a-40ef-a9a3-0d26fb655fb0")
 		(property "Reference" "C10"
-			(at 391.16 207.0099 0)
+			(at 391.16 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20573,7 +20682,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 391.16 209.5499 0)
+			(at 391.16 214.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20584,7 +20693,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 388.62 208.28 0)
+			(at 388.62 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20595,7 +20704,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 388.62 208.28 0)
+			(at 388.62 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20606,7 +20715,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 388.62 218.44 0)
+			(at 388.62 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20617,7 +20726,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung Electro-Mechanics"
-			(at 388.62 208.28 0)
+			(at 388.62 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20628,7 +20737,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B105KBFNFNE/3888586"
-			(at 388.62 208.28 0)
+			(at 388.62 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20639,7 +20748,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 388.62 208.28 0)
+			(at 388.62 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20650,7 +20759,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_VOUT" ""
-			(at 388.62 208.28 0)
+			(at 388.62 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20661,7 +20770,7 @@
 			)
 		)
 		(property "LCSC" "C318709"
-			(at 388.62 208.28 0)
+			(at 388.62 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20688,7 +20797,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 398.78 203.2 0)
+		(at 398.78 208.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20699,7 +20808,7 @@
 		(fields_autoplaced yes)
 		(uuid "4fb6a276-418e-4e8a-a14c-32d93d4b443d")
 		(property "Reference" "#PWR016"
-			(at 398.78 207.01 0)
+			(at 398.78 212.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20710,7 +20819,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 398.78 198.12 0)
+			(at 398.78 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20720,7 +20829,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 398.78 203.2 0)
+			(at 398.78 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20731,7 +20840,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 398.78 203.2 0)
+			(at 398.78 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20742,7 +20851,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 398.78 203.2 0)
+			(at 398.78 208.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20766,7 +20875,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 398.78 228.6 0)
+		(at 398.78 233.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20777,7 +20886,7 @@
 		(fields_autoplaced yes)
 		(uuid "5399f7b3-df9b-41f7-a5de-2df511027ac4")
 		(property "Reference" "#PWR021"
-			(at 398.78 232.41 0)
+			(at 398.78 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20788,7 +20897,7 @@
 			)
 		)
 		(property "Value" "+1V1"
-			(at 398.78 223.52 0)
+			(at 398.78 228.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20798,7 +20907,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 398.78 228.6 0)
+			(at 398.78 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20809,7 +20918,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 398.78 228.6 0)
+			(at 398.78 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20820,7 +20929,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 398.78 228.6 0)
+			(at 398.78 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21688,7 +21797,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 337.82 208.28 0)
+		(at 337.82 213.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21699,7 +21808,7 @@
 		(fields_autoplaced yes)
 		(uuid "5b837afe-17d9-4e28-973d-e4f89ef94437")
 		(property "Reference" "C13"
-			(at 340.36 207.0099 0)
+			(at 340.36 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21710,7 +21819,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 340.36 209.5499 0)
+			(at 340.36 214.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21721,7 +21830,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 337.82 208.28 0)
+			(at 337.82 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21732,7 +21841,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 337.82 208.28 0)
+			(at 337.82 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21743,7 +21852,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 337.82 218.44 0)
+			(at 337.82 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21754,7 +21863,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung Electro-Mechanics"
-			(at 337.82 208.28 0)
+			(at 337.82 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21765,7 +21874,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 337.82 208.28 0)
+			(at 337.82 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21776,7 +21885,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 337.82 208.28 0)
+			(at 337.82 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21787,7 +21896,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_VOUT" ""
-			(at 337.82 208.28 0)
+			(at 337.82 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21798,7 +21907,7 @@
 			)
 		)
 		(property "LCSC" "C1711"
-			(at 337.82 208.28 0)
+			(at 337.82 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23401,7 +23510,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 368.3 208.28 0)
+		(at 368.3 213.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -23412,7 +23521,7 @@
 		(fields_autoplaced yes)
 		(uuid "685b7dfd-94ec-4f99-af03-621062e30856")
 		(property "Reference" "C15"
-			(at 370.84 207.0099 0)
+			(at 370.84 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23423,7 +23532,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 370.84 209.5499 0)
+			(at 370.84 214.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23434,7 +23543,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 368.3 208.28 0)
+			(at 368.3 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23445,7 +23554,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 368.3 208.28 0)
+			(at 368.3 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23456,7 +23565,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 368.3 218.44 0)
+			(at 368.3 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23467,7 +23576,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung Electro-Mechanics"
-			(at 368.3 208.28 0)
+			(at 368.3 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23478,7 +23587,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 368.3 208.28 0)
+			(at 368.3 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23489,7 +23598,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 368.3 208.28 0)
+			(at 368.3 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23500,7 +23609,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_VOUT" ""
-			(at 368.3 208.28 0)
+			(at 368.3 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23511,7 +23620,7 @@
 			)
 		)
 		(property "LCSC" "C1711"
-			(at 368.3 208.28 0)
+			(at 368.3 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24390,7 +24499,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 378.46 208.28 0)
+		(at 378.46 213.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -24401,7 +24510,7 @@
 		(fields_autoplaced yes)
 		(uuid "70af7940-7dab-4d74-9a67-bcc4d76fcefe")
 		(property "Reference" "C9"
-			(at 381 207.0099 0)
+			(at 381 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24412,7 +24521,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 381 209.5499 0)
+			(at 381 214.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24423,7 +24532,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 378.46 208.28 0)
+			(at 378.46 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24434,7 +24543,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 378.46 208.28 0)
+			(at 378.46 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24445,7 +24554,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 378.46 218.44 0)
+			(at 378.46 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24456,7 +24565,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung Electro-Mechanics"
-			(at 378.46 208.28 0)
+			(at 378.46 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24467,7 +24576,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 378.46 208.28 0)
+			(at 378.46 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24478,7 +24587,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 378.46 208.28 0)
+			(at 378.46 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24489,7 +24598,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_VOUT" ""
-			(at 378.46 208.28 0)
+			(at 378.46 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24500,7 +24609,7 @@
 			)
 		)
 		(property "LCSC" "C1711"
-			(at 378.46 208.28 0)
+			(at 378.46 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24941,6 +25050,115 @@
 			(project "custom-keyboard"
 				(path "/fbba6d86-129d-4260-a304-e796ae0a8e81"
 					(reference "D52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 381 187.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp yes)
+		(fields_autoplaced yes)
+		(uuid "745eff1b-4e05-410c-80d7-1150da321db0")
+		(property "Reference" "H7"
+			(at 383.54 186.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 383.54 189.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+			(at 381 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 381 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 381 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_DVDD" ""
+			(at 381 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.2_VREG_VOUT" ""
+			(at 381 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" ""
+			(at 381 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "custom-keyboard"
+				(path "/fbba6d86-129d-4260-a304-e796ae0a8e81"
+					(reference "H7")
 					(unit 1)
 				)
 			)
@@ -26407,7 +26625,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 398.78 208.28 0)
+		(at 398.78 213.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -26418,7 +26636,7 @@
 		(fields_autoplaced yes)
 		(uuid "7f830f29-4301-4eaa-9749-152d58b72cff")
 		(property "Reference" "C16"
-			(at 401.32 207.0099 0)
+			(at 401.32 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26429,7 +26647,7 @@
 			)
 		)
 		(property "Value" "10u"
-			(at 401.32 209.5499 0)
+			(at 401.32 214.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26440,7 +26658,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 398.78 208.28 0)
+			(at 398.78 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26451,7 +26669,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 398.78 208.28 0)
+			(at 398.78 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26462,7 +26680,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 398.78 218.44 0)
+			(at 398.78 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26473,7 +26691,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung Electro-Mechanics"
-			(at 398.78 208.28 0)
+			(at 398.78 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26484,7 +26702,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21A106KOCLRNC/3888057"
-			(at 398.78 208.28 0)
+			(at 398.78 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26495,7 +26713,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 398.78 208.28 0)
+			(at 398.78 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26506,7 +26724,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_VOUT" ""
-			(at 398.78 208.28 0)
+			(at 398.78 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26517,7 +26735,7 @@
 			)
 		)
 		(property "LCSC" "C318695"
-			(at 398.78 208.28 0)
+			(at 398.78 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28277,7 +28495,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 327.66 208.28 0)
+		(at 327.66 213.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -28288,7 +28506,7 @@
 		(fields_autoplaced yes)
 		(uuid "8fb44173-dc56-4e7e-ba5a-3a48ccd8e9b0")
 		(property "Reference" "C11"
-			(at 330.2 207.0099 0)
+			(at 330.2 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28299,7 +28517,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 330.2 209.5499 0)
+			(at 330.2 214.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28310,7 +28528,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 327.66 208.28 0)
+			(at 327.66 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28321,7 +28539,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 327.66 208.28 0)
+			(at 327.66 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28332,7 +28550,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 327.66 218.44 0)
+			(at 327.66 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28343,7 +28561,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung Electro-Mechanics"
-			(at 327.66 208.28 0)
+			(at 327.66 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28354,7 +28572,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 327.66 208.28 0)
+			(at 327.66 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28365,7 +28583,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 327.66 208.28 0)
+			(at 327.66 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28376,7 +28594,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_VOUT" ""
-			(at 327.66 208.28 0)
+			(at 327.66 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28387,7 +28605,7 @@
 			)
 		)
 		(property "LCSC" "C1711"
-			(at 327.66 208.28 0)
+			(at 327.66 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29845,7 +30063,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 398.78 213.36 0)
+		(at 398.78 218.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -29856,7 +30074,7 @@
 		(fields_autoplaced yes)
 		(uuid "9c2d6f10-7437-4490-a3c1-f9099d9efb8e")
 		(property "Reference" "#PWR020"
-			(at 398.78 219.71 0)
+			(at 398.78 224.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29867,7 +30085,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 398.78 218.44 0)
+			(at 398.78 223.52 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29877,7 +30095,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 398.78 213.36 0)
+			(at 398.78 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29888,7 +30106,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 398.78 213.36 0)
+			(at 398.78 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29899,7 +30117,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 398.78 213.36 0)
+			(at 398.78 218.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37528,7 +37746,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 347.98 208.28 0)
+		(at 347.98 213.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -37539,7 +37757,7 @@
 		(fields_autoplaced yes)
 		(uuid "fe10158c-65e2-480f-9b8f-fcf3c4a931e8")
 		(property "Reference" "C14"
-			(at 350.52 207.0099 0)
+			(at 350.52 212.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37550,7 +37768,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 350.52 209.5499 0)
+			(at 350.52 214.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -37561,7 +37779,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 347.98 208.28 0)
+			(at 347.98 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37572,7 +37790,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 347.98 208.28 0)
+			(at 347.98 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37583,7 +37801,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 347.98 218.44 0)
+			(at 347.98 223.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37594,7 +37812,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Samsung Electro-Mechanics"
-			(at 347.98 208.28 0)
+			(at 347.98 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37605,7 +37823,7 @@
 			)
 		)
 		(property "SOURCE_URL" "https://www.digikey.com/en/products/detail/samsung-electro-mechanics/CL21B104KBCNNNC/3886661"
-			(at 347.98 208.28 0)
+			(at 347.98 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37616,7 +37834,7 @@
 			)
 		)
 		(property "KLC_S4.2_DVDD" ""
-			(at 347.98 208.28 0)
+			(at 347.98 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37627,7 +37845,7 @@
 			)
 		)
 		(property "KLC_S4.2_VREG_VOUT" ""
-			(at 347.98 208.28 0)
+			(at 347.98 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37638,7 +37856,7 @@
 			)
 		)
 		(property "LCSC" "C1711"
-			(at 347.98 208.28 0)
+			(at 347.98 213.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
