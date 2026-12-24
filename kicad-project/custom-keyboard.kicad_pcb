@@ -10177,15 +10177,15 @@
 			(uuid "b8522de5-9b83-48ff-a02e-d847400a21bd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HCTL_HC-TYPE-C-16P-01A.step"
+		(model "${KIPRJMOD}/libraries/ImageToStl.com_USB-C-SMD_HC-TYPE-C-16P-01A.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 1.27 0)
 			)
 			(scale
-				(xyz 1 1 1)
+				(xyz 0.0025 0.0025 0.0025)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz 90 -0 -0)
 			)
 		)
 	)
